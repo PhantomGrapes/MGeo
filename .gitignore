@@ -136,3 +136,6 @@ data/convert.py
 data/geoUtils.py
 resources/nlp_structbert_backbone_tiny_std
 data/*.jsonl
+
+# Claude Code settings
+.claude/*
